@@ -326,5 +326,6 @@ addEventListener('scroll',function(){hd.classList.toggle('on',scrollY>window.inn
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1,rootMargin:'0px 0px -6% 0px'});
 document.querySelectorAll('.rv').forEach(function(el,i){el.style.transitionDelay=(i%3*80)+'ms';io.observe(el)});
 </script>
+<!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "6ed43d34957a49fcb90ec8e43f7db523"}'></script>
 </body>
 </html>
