@@ -61,6 +61,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://ramuram.drca-business.workers.dev/guide/kaigyo-okane/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://ramuram.drca-business.workers.dev/guide/kaigyo-homepage/</loc>
     <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
