@@ -1,0 +1,192 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>開業資金かんたん試算｜借入の返済額と、手元のお金が何か月もつか（元融資担当作）</title><meta name="description" content="開業に必要なお金、自己資金、売上の見込みを入れるだけで、借入の毎月の返済額、自己資金の目安との差、売上が見込みを下回ったときに手元のお金が何か月もつかを計算します。入力した数字はどこにも送られません。"><link rel="canonical" href="https://ramuram.drca-business.workers.dev/guide/kaigyo-shikin-keisan/">
+<meta property="og:title" content="開業資金かんたん試算｜借入の返済額と、手元のお金が何か月もつか"><meta property="og:description" content="開業に必要なお金、自己資金、売上の見込みを入れるだけで、毎月の返済額と、手元のお金が何か月もつかを計算します。元融資担当が作りました。"><meta property="og:type" content="website"><meta property="og:url" content="https://ramuram.drca-business.workers.dev/guide/kaigyo-shikin-keisan/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@800&family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+<style>*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#f7f6f2;--paper:#fff;--ink:#14130f;--mid:#5f5c55;--line:#e4e0d6;--acc:#1c5c44;--acc-l:#e6efe9;--warm:#c0562a;--warm-l:#f8e9e1;--gut:clamp(20px,5vw,40px)}
+html{-webkit-text-size-adjust:100%}body{background:var(--bg);color:var(--ink);font-family:'Noto Sans JP',sans-serif;font-size:16.5px;line-height:2;letter-spacing:.02em}
+a{color:var(--acc)}img{max-width:100%;display:block}
+.hd{background:rgba(247,246,242,.92);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.hd .in{max-width:1000px;margin:0 auto;padding:0 var(--gut);height:64px;display:flex;align-items:center;gap:20px}
+.logo{font-family:'Figtree',sans-serif;font-weight:800;letter-spacing:.18em;color:var(--ink);text-decoration:none;font-size:18px}.logo small{font-size:10px;color:var(--mid);margin-left:8px;letter-spacing:.2em}
+.hd .cta{margin-left:auto;background:var(--acc);color:#fff;text-decoration:none;font-weight:700;font-size:13px;padding:9px 18px;border-radius:999px;white-space:nowrap}
+main{max-width:760px;margin:0 auto;padding:40px var(--gut) 80px}
+.bc{font-size:12.5px;color:var(--mid);margin-bottom:22px}.bc a{color:var(--mid)}
+h1{font-size:clamp(25px,4.6vw,34px);line-height:1.5;font-weight:900;margin-bottom:14px}
+.meta{font-size:13px;color:var(--mid);margin-bottom:30px}
+.lead{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:22px 24px;margin-bottom:34px}.lead p:last-child{margin-bottom:0}
+h2{font-size:clamp(20px,3.6vw,24px);line-height:1.55;font-weight:900;margin:52px 0 16px;padding-left:14px;border-left:5px solid var(--acc)}
+h3{font-size:17px;margin:0 0 12px}
+p{margin-bottom:18px}ul,ol{margin:0 0 18px 1.4em}li{margin-bottom:6px}
+.box{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin:22px 0}.box b{color:var(--acc)}
+table{width:100%;border-collapse:collapse;margin:14px 0 8px;font-size:15px;background:var(--paper)}th,td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}th{background:var(--acc-l);font-weight:700}td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.end{margin-top:56px;background:var(--acc);color:#fff;border-radius:22px;padding:34px 28px;text-align:center}.end h2{border:0;padding:0;margin:0 0 10px;color:#fff}.end p{opacity:.9;margin-bottom:20px}
+.end a{display:inline-block;background:#fff;color:var(--acc);font-weight:700;text-decoration:none;padding:13px 26px;border-radius:999px}
+.rel{margin-top:44px}.rel b{display:block;margin-bottom:8px}.rel li{margin-bottom:4px}
+.by{display:flex;gap:14px;align-items:center;margin-top:44px;padding-top:24px;border-top:1px solid var(--line);font-size:14px;color:var(--mid)}.by img{width:56px;height:56px;border-radius:50%;object-fit:cover}.by b{color:var(--ink)}
+footer{text-align:center;font-size:12.5px;color:var(--mid);padding:30px 0 50px}
+/* 試算 */
+.calc{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:24px clamp(18px,4vw,28px);margin-bottom:22px}
+.grp{margin-bottom:22px}.grp:last-child{margin-bottom:0}.grp>b{display:block;font-size:14px;color:var(--acc);margin-bottom:8px;letter-spacing:.06em}
+.row{display:grid;grid-template-columns:1fr auto;gap:6px 14px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.row label{font-size:15px;line-height:1.6}.row label small{display:block;font-size:12.5px;color:var(--mid)}
+.inp{display:flex;align-items:center;gap:6px}.inp input,.inp select{width:110px;font:inherit;font-size:17px;font-weight:700;text-align:right;padding:6px 10px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+.inp select{text-align:left;width:110px}.inp input:focus,.inp select:focus{outline:none;border-color:var(--acc);background:#fff}.inp span{font-size:13.5px;color:var(--mid);min-width:2.6em}
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:8px 0 18px}
+.tile{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 16px}.tile .k{font-size:13px;color:var(--mid);line-height:1.5}.tile .v{font-size:26px;font-weight:900;line-height:1.4;font-variant-numeric:tabular-nums}.tile .v small{font-size:14px;font-weight:700;margin-left:2px}.tile .s{font-size:13px;line-height:1.6;margin-top:4px}
+.ok{color:var(--acc)}.ng{color:var(--warm)}
+.chk{list-style:none;margin:0 0 18px}.chk li{background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--acc);border-radius:10px;padding:12px 16px;margin-bottom:10px;font-size:15px;line-height:1.8}.chk li.w{border-left-color:var(--warm);background:var(--warm-l)}
+.chart{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 10px 6px;margin:8px 0 10px}.chart svg{width:100%;height:auto;display:block}
+.lg{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--mid);padding:4px 8px 8px}.lg i{display:inline-block;width:18px;height:3px;border-radius:2px;vertical-align:middle;margin-right:6px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 4px}.btn{font:inherit;font-size:14px;font-weight:700;border:1.5px solid var(--acc);color:var(--acc);background:#fff;border-radius:999px;padding:8px 18px;cursor:pointer}.btn.p{background:var(--acc);color:#fff;text-decoration:none}
+.note{font-size:13px;color:var(--mid);line-height:1.8}
+@media(max-width:480px){.inp input,.inp select{width:88px;font-size:16px;padding:6px 8px}.inp span{min-width:2.2em;font-size:12.5px}.row{gap:6px 10px}}
+</style><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"開業資金かんたん試算","applicationCategory":"FinanceApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"description":"開業に必要なお金、自己資金、売上の見込みから、借入の返済額と、手元のお金が何か月もつかを計算します。","author":{"@type":"Person","name":"ラムラム"},"url":"https://ramuram.drca-business.workers.dev/guide/kaigyo-shikin-keisan/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://ramuram.drca-business.workers.dev/"},{"@type":"ListItem","position":2,"name":"記事","item":"https://ramuram.drca-business.workers.dev/guide/"},{"@type":"ListItem","position":3,"name":"開業資金かんたん試算","item":"https://ramuram.drca-business.workers.dev/guide/kaigyo-shikin-keisan/"}]}]}</script></head><body>
+<header class="hd"><div class="in"><a class="logo" href="../../">RAMURAM<small>KYOTO</small></a><a class="cta" href="../../#contact">無料で見本をつくる</a></div></header><main>
+<nav class="bc"><a href="../../">トップ</a> ＞ <a href="../">記事</a> ＞ 開業資金かんたん試算</nav>
+<h1>開業資金かんたん試算｜借入の返済額と、手元のお金が何か月もつか</h1><p class="meta">2026.12.06 公開　｜　ラムラム（京都・元銀行員）</p>
+<div class="lead"><p>銀行で事業性融資を6年担当していたとき、開業前の方と一緒に何度も電卓をたたいたのが、ここで出す数字です。</p><p>数字を入れると、毎月の返済額、自己資金の目安との差、売上が見込みより少なかったときに手元のお金が何か月もつかが、その場で出ます。入力した数字はこのページの中で計算するだけで、どこにも送られません。</p></div>
+
+<h2>数字を入れる</h2>
+<p class="note">はじめは架空のカフェの数字が入っています。単位は「万円」です。</p>
+<form class="calc" id="f" onsubmit="return false">
+<div class="grp"><b>開業に必要なお金</b>
+<div class="row"><label for="e">設備・内装にかかるお金<small>内装工事、厨房機器、備品、保証金など</small></label><div class="inp"><input id="e" type="number" inputmode="decimal" min="0" step="10" value="600"><span>万円</span></div></div>
+<div class="row"><label for="w">開業後に手元に残しておくお金<small>売上が安定するまでの支払いにあてる分</small></label><div class="inp"><input id="w" type="number" inputmode="decimal" min="0" step="10" value="200"><span>万円</span></div></div>
+<div class="row"><label for="s">そのうち、自分で用意するお金（自己資金）</label><div class="inp"><input id="s" type="number" inputmode="decimal" min="0" step="10" value="200"><span>万円</span></div></div>
+</div>
+<div class="grp"><b>借りるお金</b>
+<div class="row"><label for="y">返す期間</label><div class="inp"><select id="y"><option value="5">5年</option><option value="7" selected>7年</option><option value="10">10年</option><option value="15">15年</option></select><span></span></div></div>
+<div class="row"><label for="r">金利（年）<small>分からなければ、そのままで大丈夫です</small></label><div class="inp"><input id="r" type="number" inputmode="decimal" min="0" max="20" step="0.1" value="2.5"><span>%</span></div></div>
+</div>
+<div class="grp"><b>開業後の毎月</b>
+<div class="row"><label for="m">売上の見込み</label><div class="inp"><input id="m" type="number" inputmode="decimal" min="0" step="1" value="120"><span>万円</span></div></div>
+<div class="row"><label for="c">仕入れ・材料の割合<small>売上100円のうち、材料や仕入れにかかる分</small></label><div class="inp"><input id="c" type="number" inputmode="decimal" min="0" max="100" step="1" value="30"><span>%</span></div></div>
+<div class="row"><label for="x">決まって出ていくお金<small>家賃、人件費、光熱費、通信費など。返済は入れない</small></label><div class="inp"><input id="x" type="number" inputmode="decimal" min="0" step="1" value="50"><span>万円</span></div></div>
+<div class="row"><label for="h">自分の生活費として取る額</label><div class="inp"><input id="h" type="number" inputmode="decimal" min="0" step="1" value="20"><span>万円</span></div></div>
+</div>
+</form>
+
+<h2>結果</h2>
+<div class="res">
+<div class="tile"><div class="k">借りる額</div><div class="v" id="o-loan">-</div></div>
+<div class="tile"><div class="k">毎月の返済（はじめの月）</div><div class="v" id="o-pay">-</div><div class="s" id="o-pay-s"></div></div>
+<div class="tile"><div class="k">見込みどおりの月の手残り</div><div class="v" id="o-net">-</div><div class="s">返済と生活費を払ったあと</div></div>
+<div class="tile"><div class="k">手残りが0円になる月の売上</div><div class="v" id="o-be">-</div><div class="s" id="o-be-s"></div></div>
+</div>
+
+<h3>元融資担当が見ていた2つの目安</h3>
+<ul class="chk" id="o-chk"></ul>
+
+<h3>売上が見込みより少なかったら</h3>
+<p class="note" style="margin-bottom:10px">「開業後に手元に残しておくお金」から、毎月の手残り（マイナスなら不足分）を足し引きした残りです。開業してしばらくは、見込みどおりにいかない月があるのがふつうです。</p>
+<table><thead><tr><th>売上</th><th>毎月の手残り</th><th>手元のお金</th></tr></thead><tbody id="o-tbl"></tbody></table>
+<div class="chart"><svg id="o-svg" viewBox="0 0 640 260" role="img" aria-label="手元のお金の推移（24か月）"></svg>
+<div class="lg"><span><i style="background:var(--acc)"></i>見込みどおり</span><span><i style="background:var(--warm)"></i>見込みの7割</span><span><i style="background:#8b877d"></i>見込みの5割</span></div></div>
+<div class="btns"><button class="btn" type="button" id="copy">結果を文字でコピー</button><button class="btn" type="button" id="reset">架空カフェの数字に戻す</button></div>
+<p class="note" id="copy-msg" aria-live="polite"></p>
+
+<h2>この試算で分からないこと</h2>
+<ul>
+<li>融資が受けられるかどうかは分かりません。ここで出すのは、面談でよく聞かれる点を自分で先に確かめるための数字です。</li>
+<li>返済は、毎月同じ額の元金と、残っている額にかかる利息を払う形（元金均等）で計算しています。返し始めを遅らせる期間（据置）は入れていません。</li>
+<li>税金、季節による売上の波、入金と支払いの日のずれは入れていません。ずれの考え方は<a href="../kaigyo-okane/">開業1年目、お金が足りなくなるのはいつ？</a>に書きました。</li>
+<li>実際の金利や返す期間は、借りる先や条件で変わります。必ず借りる先の案内で確かめてください。</li>
+</ul>
+
+<div class="box"><b>この数字を、元融資担当と一緒に見ませんか</b><br>計画書の添削と、半年分の資金繰り表をセットでお受けしています。「結果を文字でコピー」した内容を、ご相談のときに貼っていただければ、そこから始められます。<div class="btns" style="margin-top:12px"><a class="btn p" href="https://coconala.com/services/4540940" target="_blank" rel="noopener">ココナラで見る（開業準備セット）</a></div><span class="note">ココナラで「ラムラム　元融資担当」と探しても出てきます。</span></div>
+
+<div class="end"><h2>あなたのお店の見本を、無料でお作りします</h2><p>開業の準備で忙しい時期でも、お店の名前を教えていただければ、スマホのトップページの見本を1枚お作りします。見てから決めてください。</p><a href="../../#contact">無料で見本をつくる</a></div>
+<div class="by"><img src="../../assets/profile/ramuram.jpg" alt="ラムラム"><div><b>ラムラム</b><br>京都で個人店のホームページを作っています。銀行で6年、事業性融資を担当していました。</div></div>
+<div class="rel"><b>ほかの記事</b><ul><li><a href="../kaigyo-okane/">開業1年目、お金が足りなくなるのはいつ？元融資担当が見てきた2つの場面</a></li><li><a href="../kaigyo-homepage/">お店を開業したら、ホームページはいつ作る？開業前後にやっておくこと</a></li><li><a href="../kyoto-homepage-price/">京都の個人店のホームページ、いくらかかる？料金の内訳と安く始める方法</a></li></ul></div>
+</main><footer>© 2026 ラムラム｜京都の小さなお店のホームページ制作 ／ <a href="../../">トップ</a> ／ <a href="../">記事一覧</a></footer>
+<script>
+(function(){
+  var D={e:600,w:200,s:200,y:'7',r:2.5,m:120,c:30,x:50,h:20};
+  var $=function(id){return document.getElementById(id)};
+  var num=function(id){var v=parseFloat($(id).value);return isFinite(v)&&v>0?v:0};
+  // 万円の表示（小数1桁まで、不要な0は消す）
+  var man=function(v){var a=Math.round(Math.abs(v)*10)/10;return (v<0&&a>0?'−':'')+a.toLocaleString('ja-JP',{maximumFractionDigits:1})};
+  var SC=[{k:'見込みどおり',f:1,col:'var(--acc)'},{k:'見込みの7割',f:.7,col:'var(--warm)'},{k:'見込みの5割',f:.5,col:'#8b877d'}];
+
+  function calc(){
+    var E=num('e'),W=num('w'),S=num('s'),Y=parseInt($('y').value,10),R=Math.min(num('r'),20)/100,
+        M=num('m'),C=Math.min(num('c'),100)/100,X=num('x'),H=num('h');
+    var T=E+W,L=Math.max(T-S,0),N=Y*12,P=N?L/N:0;
+    // k か月目（1始まり）の返済額：元金 + 残高にかかる利息
+    var pay=function(k){if(k>N||L<=0)return 0;var bal=L-P*(k-1);return P+bal*R/12};
+    var p1=pay(1),interestTotal=0;for(var k=1;k<=N;k++)interestTotal+=(L-P*(k-1))*R/12;
+    var net=function(f,k){return M*f*(1-C)-X-H-pay(k)};
+    var be=(1-C)>0?(X+H+p1)/(1-C):Infinity;
+
+    $('o-loan').innerHTML=man(L)+'<small>万円</small>';
+    $('o-pay').innerHTML=man(p1)+'<small>万円</small>';
+    $('o-pay-s').textContent=L>0?(Y+'年で返す場合。利息の合計は約'+man(interestTotal)+'万円'):'借入なし';
+    var n1=net(1,1);
+    $('o-net').innerHTML='<span class="'+(n1>=0?'ok':'ng')+'">'+man(n1)+'</span><small>万円</small>';
+    $('o-be').innerHTML=isFinite(be)?man(be)+'<small>万円</small>':'-';
+    $('o-be-s').textContent=isFinite(be)?(M>0?'見込みの'+Math.round(be/M*100)+'%にあたる売上':''):'仕入れの割合が100%だと計算できません';
+
+    // 目安のチェック
+    var chk=[],quarter=L/4;
+    if(L<=0){chk.push(['借りる必要がない計画です。','ok'])}
+    else if(S>=quarter){chk.push(['自己資金は'+man(S)+'万円で、借りる額の4分の1（'+man(quarter)+'万円）に届いています。私が担当していたころの感覚では、話を進めやすい額です。','ok'])}
+    else{chk.push(['自己資金は'+man(S)+'万円で、借りる額の4分の1（'+man(quarter)+'万円）まで、あと'+man(quarter-S)+'万円です。足りなくても借りられないわけではありませんが、どう貯めてきたか、ほかに出せるお金はあるかを、面談でていねいに説明できるようにしておくと安心です。','w'])}
+    var out=X+M*C+p1,need=out*3;
+    if(W>=need){chk.push(['手元に残すお金は'+man(W)+'万円で、毎月の経費（家賃・人件費・仕入れ・返済で約'+man(out)+'万円）の3か月分（'+man(need)+'万円）があります。','ok'])}
+    else{chk.push(['手元に残すお金は'+man(W)+'万円で、毎月の経費（家賃・人件費・仕入れ・返済で約'+man(out)+'万円）の3か月分（'+man(need)+'万円）まで、あと'+man(need-W)+'万円です。開業してしばらくの売上が読めない時期を、どうしのぐかを考えておきましょう。','w'])}
+    $('o-chk').innerHTML=chk.map(function(c){return '<li class="'+(c[1]==='w'?'w':'')+'">'+c[0]+'</li>'}).join('');
+
+    // 売上別の推移（36か月まで見る）
+    var rows=[],series=[];
+    SC.forEach(function(sc){
+      var cash=W,out=0,pts=[W];
+      for(var k=1;k<=36;k++){cash+=net(sc.f,k);if(k<=24)pts.push(cash);if(cash<0&&!out)out=k}
+      series.push(pts);
+      var nm=net(sc.f,1),txt;
+      if(out)txt='<span class="ng">'+out+'か月目に足りなくなる</span>';
+      else if(nm>=0)txt='<span class="ok">減らずに増えていく</span>';
+      else txt='3年はもつ（毎月'+man(-nm)+'万円ずつ減る）';
+      rows.push({k:sc.k,f:sc.f,nm:nm,txt:txt,out:out});
+    });
+    $('o-tbl').innerHTML=rows.map(function(r){return '<tr><td>'+r.k+'（'+man(M*r.f)+'万円）</td><td class="n '+(r.nm>=0?'ok':'ng')+'">'+man(r.nm)+'万円</td><td>'+r.txt+'</td></tr>'}).join('');
+    draw(series);
+    window.__res={L:L,p1:p1,n1:n1,be:be,rows:rows,chk:chk,E:E,W:W,S:S,Y:Y,R:R,M:M,C:C,X:X,H:H};
+  }
+
+  function draw(series){
+    var w=640,h=260,l=56,rgt=14,t=14,b=30,iw=w-l-rgt,ih=h-t-b;
+    var all=[].concat.apply([],series),mx=Math.max.apply(null,all.concat([0])),mn=Math.min.apply(null,all.concat([0]));
+    if(mx===mn)mx=mn+1;var pad=(mx-mn)*.08;mx+=pad;mn-=(mn<0?pad:0);
+    var X=function(i){return l+iw*i/24},Y=function(v){return t+ih*(mx-v)/(mx-mn)};
+    var s='';
+    // 目盛り
+    var step=nice((mx-mn)/5);for(var v=Math.ceil(mn/step)*step;v<=mx;v+=step){var yy=Y(v).toFixed(1);s+='<line x1="'+l+'" x2="'+(w-rgt)+'" y1="'+yy+'" y2="'+yy+'" stroke="#e4e0d6" stroke-width="1"/><text x="'+(l-8)+'" y="'+yy+'" dy="4" text-anchor="end" font-size="11" fill="#5f5c55">'+man(v)+'</text>'}
+    s+='<line x1="'+l+'" x2="'+(w-rgt)+'" y1="'+Y(0).toFixed(1)+'" y2="'+Y(0).toFixed(1)+'" stroke="#14130f" stroke-width="1.2"/>';
+    [0,6,12,18,24].forEach(function(m){s+='<text x="'+X(m).toFixed(1)+'" y="'+(h-8)+'" text-anchor="middle" font-size="11" fill="#5f5c55">'+(m===0?'開業時':m+'か月')+'</text>'});
+    s+='<text x="'+(l-8)+'" y="'+(t-2)+'" text-anchor="end" font-size="10" fill="#5f5c55">万円</text>';
+    series.slice().reverse().forEach(function(pts,ri){var sc=SC[SC.length-1-ri];
+      s+='<polyline fill="none" stroke="'+sc.col+'" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" points="'+pts.map(function(v,i){return X(i).toFixed(1)+','+Y(v).toFixed(1)}).join(' ')+'"/>'});
+    $('o-svg').innerHTML=s;
+  }
+  function nice(x){var e=Math.pow(10,Math.floor(Math.log10(x))),f=x/e;return (f<=1?1:f<=2?2:f<=2.5?2.5:f<=5?5:10)*e}
+
+  function text(){var r=window.__res;if(!r)return '';
+    var L=['【開業資金かんたん試算の結果】',
+      '設備・内装 '+man(r.E)+'万円／手元に残す '+man(r.W)+'万円／自己資金 '+man(r.S)+'万円',
+      '借りる額 '+man(r.L)+'万円（'+r.Y+'年・年'+(Math.round(r.R*1000)/10)+'%）／はじめの月の返済 '+man(r.p1)+'万円',
+      '毎月：売上見込み '+man(r.M)+'万円、仕入れ '+Math.round(r.C*100)+'%、決まった支払い '+man(r.X)+'万円、生活費 '+man(r.H)+'万円',
+      '見込みどおりの手残り '+man(r.n1)+'万円／手残り0円の売上 '+(isFinite(r.be)?man(r.be)+'万円':'-')];
+    r.rows.forEach(function(x){L.push(x.k+'：毎月 '+man(x.nm)+'万円、'+x.txt.replace(/<[^>]+>/g,''))});
+    return L.join('\n')}
+
+  $('copy').addEventListener('click',function(){var t=text(),msg=$('copy-msg');
+    var done=function(){msg.textContent='コピーしました。ご相談のメッセージに貼り付けてください。'};
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,function(){fallback(t);done()})}else{fallback(t);done()}});
+  function fallback(t){var a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(a)}
+  $('reset').addEventListener('click',function(){Object.keys(D).forEach(function(k){$(k).value=D[k]});calc();$('copy-msg').textContent=''});
+  $('f').addEventListener('input',calc);$('f').addEventListener('change',calc);
+  calc();
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "6ed43d34957a49fcb90ec8e43f7db523"}'></script>
+</body></html>
