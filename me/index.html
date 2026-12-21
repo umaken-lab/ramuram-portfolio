@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>この端末を数えない</title>
+<style>
+  body { font-family: -apple-system, "Hiragino Sans", "Yu Gothic", sans-serif; margin: 0; padding: 48px 24px; color: #222; background: #faf8f4; line-height: 1.8; }
+  main { max-width: 420px; margin: 0 auto; }
+  h1 { font-size: 20px; margin: 0 0 16px; }
+  p { margin: 0 0 12px; }
+  .state { font-size: 18px; font-weight: bold; padding: 16px; border-radius: 8px; background: #fff; border: 1px solid #ddd; margin: 20px 0; }
+  a { color: #555; }
+</style>
+</head>
+<body>
+<main>
+  <h1>この端末を数えない</h1>
+  <div class="state" id="state">確かめています…</div>
+  <p>このページを開いた端末（このブラウザ）からの訪問は、ホームページの訪問数に入りません。</p>
+  <p>Safari、Chrome、インスタのアプリの中など、ブラウザごとに一度ずつ開いてください。</p>
+  <p><a href="/me/?off">数える状態に戻す</a> ／ <a href="/">トップページへ</a></p>
+</main>
+<script>
+(function () {
+  var K = 'ramuram_me', el = document.getElementById('state');
+  try {
+    if (location.search.indexOf('off') !== -1) {
+      localStorage.removeItem(K);
+      el.textContent = '数える状態に戻しました';
+    } else {
+      localStorage.setItem(K, '1');
+      el.textContent = '設定しました。この端末は数えません';
+    }
+  } catch (e) {
+    el.textContent = 'このブラウザでは設定できませんでした（プライベートモードでは保存できません）';
+  }
+})();
+</script>
+</body>
+</html>

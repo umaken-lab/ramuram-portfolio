@@ -326,6 +326,6 @@ addEventListener('scroll',function(){hd.classList.toggle('on',scrollY>window.inn
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1,rootMargin:'0px 0px -6% 0px'});
 document.querySelectorAll('.rv').forEach(function(el,i){el.style.transitionDelay=(i%3*80)+'ms';io.observe(el)});
 </script>
-<!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "467a3fa5c0e5444b9888d564e38f9669"}'></script>
+<!-- Cloudflare Web Analytics（印のついた端末は数えない。印は /me/ か、ページ下の帯を3秒以内に5回たたくとつく） --><script>(function(){var K='ramuram_me';function me(){try{return localStorage.getItem(K)==='1'}catch(e){return false}}if(!me()){var s=document.createElement('script');s.defer=true;s.src='https://static.cloudflareinsights.com/beacon.min.js';s.setAttribute('data-cf-beacon','{"token": "467a3fa5c0e5444b9888d564e38f9669"}');document.body.appendChild(s)}var f=document.querySelector('footer');if(f){var n=0,t=0;f.addEventListener('click',function(){var now=Date.now();if(now-t>3000)n=0;t=now;n++;if(n>=5){n=0;try{localStorage.setItem(K,'1');alert('この端末からの訪問は、これから数えません')}catch(e){}}})}})();</script>
 </body>
 </html>
