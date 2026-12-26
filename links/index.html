@@ -3,237 +3,62 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ラムラム｜京都のホームページ制作</title>
-<meta name="description" content="京都で、個人事業主と中小企業さまのホームページを制作しています。制作事例・料金・ご相談はこちらから。">
+<title>ラムラム｜元融資担当の、開業資金と融資の準備</title>
+<meta name="description" content="銀行で事業性融資を6年担当した元銀行員が、創業計画書の見直しと融資の面談の準備をお手伝いします。無料の計画書セルフチェック、サービスと料金、ご相談はこちらから。">
+<meta name="robots" content="noindex">
 <meta property="og:type" content="website">
-<meta property="og:title" content="ラムラム｜京都のホームページ制作">
-<meta property="og:description" content="京都で、個人事業主と中小企業さまのホームページを制作しています。">
-<meta property="og:image" content="https://ramuram.drca-business.workers.dev/links/avatar.jpg">
+<meta property="og:title" content="ラムラム｜元融資担当の、開業資金と融資の準備">
+<meta property="og:description" content="創業計画書の見直しと融資の面談の準備。会社員のまま開業準備をしている方も、夜と土日にオンラインで。">
+<meta property="og:image" content="https://ramuram.drca-business.workers.dev/assets/top/hero.jpg">
 <meta property="og:url" content="https://ramuram.drca-business.workers.dev/links/">
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;800&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Serif+JP:wght@500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
-:root{
-  --bg:#fbfaf7;
-  --surface:#fff;
-  --ink:#15130f;
-  --mid:#6e6a61;
-  --line:#e7e3db;
-  --green:#1c5c44;
-  --green-d:#154634;
-  --autumn:#c0562a;
-  --autumn-soft:#fdf1e9;
-}
-html{-webkit-text-size-adjust:100%}
-body{
-  background:var(--bg);color:var(--ink);
-  font-family:'Figtree','Noto Sans JP',system-ui,sans-serif;
-  line-height:1.9;letter-spacing:.02em;font-feature-settings:"palt";
-  -webkit-font-smoothing:antialiased;
-  min-height:100vh;display:flex;justify-content:center;
-}
-body::before{
-  content:'';position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.5;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.035'/%3E%3C/svg%3E");
-}
-.wrap{position:relative;z-index:1;width:100%;max-width:500px;padding:3.4rem 1.4rem 2.6rem}
-
-@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
-.r{opacity:0;animation:rise .8s cubic-bezier(.22,1,.36,1) forwards}
-.d1{animation-delay:.04s}.d2{animation-delay:.14s}.d3{animation-delay:.24s}
-.d4{animation-delay:.34s}.d5{animation-delay:.44s}.d6{animation-delay:.54s}.d7{animation-delay:.64s}
-@media(prefers-reduced-motion:reduce){.r{animation:none;opacity:1}}
-
-/* ── 社名まわり ── */
-.id{text-align:center}
-.mark{
-  font-size:clamp(1.5rem,7vw,1.95rem);
-  font-weight:500;letter-spacing:.42em;
-  text-indent:.42em;line-height:1;
-}
-.id .rule{
-  width:34px;height:1px;background:var(--green);
-  margin:1.1rem auto;
-}
-.role{
-  font-size:.6rem;font-weight:600;letter-spacing:.26em;
-  color:var(--mid);
-}
-.stmt{
-  font-size:clamp(1.15rem,5.2vw,1.42rem);
-  font-weight:700;line-height:2;letter-spacing:.01em;
-  margin-top:1.9rem;
-}
-.sub{font-size:.84rem;color:var(--mid);margin-top:1rem}
-
-.badge{
-  display:inline-flex;align-items:center;gap:.5rem;margin-top:1.6rem;
-  background:var(--autumn-soft);color:var(--autumn);
-  border:1px solid rgba(192,86,42,.22);
-  padding:.42rem 1rem;border-radius:999px;font-size:.73rem;font-weight:500;
-}
-.badge i{width:6px;height:6px;border-radius:50%;background:var(--autumn);font-style:normal;flex:none}
-
-/* ── 安心の帯 ── */
-.assure{
-  display:flex;margin:2.2rem 0 1.5rem;
-  border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:.9rem 0;
-}
-.assure div{flex:1;text-align:center;font-size:.63rem;color:var(--mid);line-height:1.6}
-.assure div+div{border-left:1px solid var(--line)}
-.assure strong{display:block;font-size:.82rem;font-weight:700;color:var(--green)}
-
-/* ── カード ── */
-.links{display:flex;flex-direction:column;gap:10px}
-.card{
-  display:block;position:relative;text-decoration:none;color:inherit;
-  background:var(--surface);border:1px solid var(--line);border-radius:4px;
-  padding:1.2rem 2.8rem 1.25rem 1.3rem;
-  transition:transform .22s cubic-bezier(.22,.9,.3,1),box-shadow .22s,border-color .22s;
-}
-.card:hover,.card:focus-visible{transform:translateY(-2px);border-color:#cfc8bb;box-shadow:0 14px 28px -18px rgba(21,19,15,.45);outline:none}
-.card:active{transform:translateY(0)}
-.card.primary{background:var(--green);border-color:var(--green)}
-.card.primary .lab{color:rgba(255,255,255,.62)}
-.card.primary .ttl{color:#fff}
-.card.primary .dsc{color:rgba(255,255,255,.78)}
-.card.primary .ar{color:rgba(255,255,255,.9)}
-.card.primary:hover{background:var(--green-d)}
-.lab{font-size:.55rem;font-weight:600;letter-spacing:.24em;color:var(--green);margin-bottom:.45rem}
-.ttl{font-size:.98rem;font-weight:700;line-height:1.55}
-.dsc{font-size:.73rem;color:var(--mid);line-height:1.8;margin-top:.3rem}
-.ar{position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);font-size:.82rem;color:var(--mid);transition:transform .22s}
-.card:hover .ar{transform:translateY(-50%) translateX(4px)}
-
-/* ── サンプル ── */
-.samples{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-.sample{
-  display:block;text-decoration:none;color:inherit;text-align:center;
-  background:var(--surface);border:1px solid var(--line);border-radius:4px;
-  padding:1rem .5rem;transition:transform .22s,border-color .22s;
-}
-.sample:hover{transform:translateY(-2px);border-color:#cfc8bb}
-.sample b{display:block;font-size:.78rem;font-weight:700}
-.sample span{display:block;font-size:.6rem;color:var(--mid);margin-top:.15rem;letter-spacing:.06em}
-
-/* ── 区切り ── */
-.div{display:flex;align-items:center;gap:11px;margin:2rem 0 1.1rem}
-.div::before,.div::after{content:'';flex:1;height:1px;background:var(--line)}
-.div span{font-size:.54rem;font-weight:600;letter-spacing:.24em;color:var(--mid)}
-
-/* ── SNS ── */
-.sns{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-.sns a{
-  display:block;text-align:center;text-decoration:none;color:inherit;
-  background:var(--surface);border:1px solid var(--line);border-radius:4px;
-  padding:.72rem .4rem;font-size:.77rem;font-weight:500;
-  transition:transform .22s,border-color .22s;
-}
-.sns a:hover{transform:translateY(-2px);border-color:var(--ink)}
-
-/* ── 担当者 ── */
-.who{
-  display:flex;align-items:center;gap:.9rem;margin-top:2rem;
-  padding-top:1.5rem;border-top:1px solid var(--line);
-}
-.who img{
-  width:46px;height:46px;border-radius:50%;object-fit:cover;flex:none;
-  border:1px solid var(--line);background:var(--surface);
-}
-.who b{display:block;font-size:.84rem;font-weight:700}
-.who span{display:block;font-size:.7rem;color:var(--mid);line-height:1.7}
-
-footer{margin-top:1.8rem;text-align:center;font-size:.58rem;letter-spacing:.1em;color:var(--mid);line-height:2.1}
-
-@media(max-width:380px){
-  .wrap{padding:2.8rem 1.1rem 2.2rem}
-  .mark{letter-spacing:.3em;text-indent:.3em}
-  .card{padding:1.1rem 2.5rem 1.15rem 1.1rem}
-  .samples{grid-template-columns:1fr}
-}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--navy:#0e1f2f;--navy2:#162c40;--gold:#a8874f;--gold-l:#c9b083;--ivory:#f6f3ec;--ink:#1d2733;--mid:#5b6673;--line:#ddd6c8}
+body{background:var(--navy);color:#fff;font-family:'Noto Sans JP',sans-serif;font-size:15px;line-height:1.8;letter-spacing:.04em;-webkit-font-smoothing:antialiased;min-height:100vh}
+a{color:inherit;text-decoration:none}
+.top{position:relative;background:var(--navy) url(../assets/top/hero.jpg) center/cover no-repeat;padding:56px 24px 40px;text-align:center}
+.top::before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,31,47,.82),rgba(14,31,47,.97))}
+.top>*{position:relative}
+.top img{width:84px;height:84px;border-radius:50%;object-fit:cover;margin:0 auto 16px;border:1px solid var(--gold-l)}
+.logo{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:26px;letter-spacing:.24em}
+.en{font-family:'Cormorant Garamond',serif;font-weight:500;letter-spacing:.18em;font-size:13px;color:var(--gold-l);display:block}
+.top h1{font-family:'Noto Serif JP',serif;font-weight:600;font-size:21px;line-height:1.7;letter-spacing:.08em;margin:18px 0 12px}
+.top p{font-size:13.5px;opacity:.8}
+.list{max-width:520px;margin:0 auto;padding:10px 20px 40px}
+.it{display:block;border:1px solid rgba(201,176,131,.4);padding:20px 22px;margin-top:14px;transition:.2s;position:relative}
+.it:hover{background:var(--navy2);border-color:var(--gold-l)}
+.it b{display:block;font-family:'Noto Serif JP',serif;font-weight:600;font-size:17px;letter-spacing:.06em;margin-top:2px}
+.it span.d{display:block;font-size:13px;opacity:.72;margin-top:4px}
+.it::after{content:'→';position:absolute;right:20px;top:50%;transform:translateY(-50%);color:var(--gold-l)}
+.it b,.it span.d{padding-right:24px}
+.it.main{background:var(--gold);border-color:var(--gold)}.it.main .en{color:#fff;opacity:.85}.it.main span.d{opacity:.9}.it.main::after{color:#fff}.it.main:hover{background:#8f7140}
+.sub{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.sub a{border:1px solid rgba(255,255,255,.18);padding:14px;text-align:center;font-size:13.5px}.sub a:hover{border-color:var(--gold-l)}
+.foot{text-align:center;padding:10px 20px 50px;font-size:12.5px;opacity:.6}.foot a{margin:0 8px;border-bottom:1px solid rgba(255,255,255,.3)}
 </style>
-<link rel="canonical" href="https://ramuram.drca-business.workers.dev/links/">
-<script data-canonical-block>
-/* 旧URL(github.io)でアクセスされた場合のみ、新URLへ転送する */
-(function(){try{if(location.hostname.indexOf('github.io')>-1){location.replace('https://ramuram.drca-business.workers.dev/links/'+location.search+location.hash);}}catch(e){}})();
-</script>
 </head>
 <body>
-<div class="wrap">
-
-  <header class="id">
-    <div class="mark r d1">RAMURAM</div>
-    <div class="rule r d1"></div>
-    <div class="role r d2">WEB DESIGN &amp; BUILD — KYOTO</div>
-    <h1 class="stmt r d2">お店のことが、<br>ちゃんと伝わる<br>ホームページを。</h1>
-    <p class="sub r d3">京都で、個人事業主と中小企業さまのホームページを作っています。</p>
-    <span class="badge r d3"><i></i>年末年始キャンペーン実施中（1/31まで） ／ 先着3社様</span>
-  </header>
-
-  <div class="assure r d4">
-    <div><strong>無料</strong>まず相談から</div>
-    <div><strong>京都</strong>直接伺えます</div>
-    <div><strong>公開後</strong>更新も代行</div>
-  </div>
-
-  <nav class="links">
-    <a class="card primary r d4" href="../">
-      <div class="lab">WORKS &amp; PRICE</div>
-      <div class="ttl">制作事例と料金を見る</div>
-      <div class="dsc">1ページ ¥80,000〜。いまは先着3社様に限り ¥30,000〜でお受けしています。</div>
-      <span class="ar">→</span>
-    </a>
-
-    <a class="card r d5" href="https://docs.google.com/forms/d/e/1FAIpQLSc5Ztgum622hbO3RSzC9vFnC03FXJvzJuC43gNAPGAZCO04lg/viewform" target="_blank" rel="noopener">
-      <div class="lab">CONTACT</div>
-      <div class="ttl">無料で相談する</div>
-      <div class="dsc">「こんなサイト作れる？」という質問だけでも歓迎です。平日21時まで・土日も返信します。</div>
-      <span class="ar">→</span>
-    </a>
-
-    <a class="card r d5" href="../guide/kaigyo-shikin-keisan/">
-      <div class="lab">FREE TOOL</div>
-      <div class="ttl">開業資金かんたん試算</div>
-      <div class="dsc">借入の毎月の返済額と、手元のお金が何か月もつかを、数字を入れるだけで計算します。無料です。</div>
-      <span class="ar">→</span>
-    </a>
-
-    <a class="card r d5" href="https://note.com/cc_fukugyo/n/naaa0123b3d19" target="_blank" rel="noopener">
-      <div class="lab">FOR FOUNDERS</div>
-      <div class="ttl">創業融資の面談練習セット</div>
-      <div class="dsc">元融資担当が作った、AIが面談官になって質問してくる説明文と30問の解説です（note・1,980円）。</div>
-      <span class="ar">→</span>
-    </a>
-  </nav>
-
-  <div class="div r d5"><span>SAMPLES</span></div>
-  <div class="samples r d6">
-    <a class="sample" href="../works/komichi-cafe/"><b>喫茶こみち</b><span>CAFE</span></a>
-    <a class="sample" href="../works/lino-hair/"><b>LINO</b><span>HAIR SALON</span></a>
-    <a class="sample" href="../works/lune-nail/"><b>Lune Nail</b><span>NAIL</span></a>
-  </div>
-
-  <div class="div r d6"><span>ALSO</span></div>
-  <div class="sns r d7">
-    <a href="https://note.com/cc_fukugyo" target="_blank" rel="noopener">note</a>
-    <a href="https://x.com/ramuram_web" target="_blank" rel="noopener">X</a>
-    <a href="https://www.instagram.com/ramuram.cc/" target="_blank" rel="noopener">Instagram</a>
-  </div>
-
-  <div class="who r d7">
-    <img src="avatar.jpg" alt="" width="46" height="46" loading="lazy">
-    <div>
-      <b>ラムラム</b>
-      <span>元銀行員／京都・オンライン全国対応</span>
-    </div>
-  </div>
-
-  <footer class="r d7">&copy; 2026 RAMURAM</footer>
-
+<div class="top">
+  <img src="../assets/profile/ramuram.jpg" alt="ラムラム">
+  <div class="logo">RAMURAM</div>
+  <span class="en">Funding Preparation for New Business</span>
+  <h1>開業のお金の準備を、<br>融資する側の目線で。</h1>
+  <p>銀行で事業性融資を6年担当した元銀行員です。<br>会社員のまま開業準備をしている方も、<br>夜と土日に、オンラインで。</p>
 </div>
-<!-- Cloudflare Web Analytics（印のついた端末は数えない。印は /me/ か、ページ下の帯を3秒以内に5回たたくとつく） --><script>(function(){var K='ramuram_me';function me(){try{return localStorage.getItem(K)==='1'}catch(e){return false}}if(!me()){var s=document.createElement('script');s.defer=true;s.src='https://static.cloudflareinsights.com/beacon.min.js';s.setAttribute('data-cf-beacon','{"token": "467a3fa5c0e5444b9888d564e38f9669"}');document.body.appendChild(s)}var f=document.querySelector('footer');if(f){var n=0,t=0;f.addEventListener('click',function(){var now=Date.now();if(now-t>3000)n=0;t=now;n++;if(n>=5){n=0;try{localStorage.setItem(K,'1');alert('この端末からの訪問は、これから数えません')}catch(e){}}})}})();</script>
+<div class="list">
+  <a class="it main" href="../guide/keikakusho-check/"><span class="en">Free Self Check</span><b>創業計画書セルフチェック</b><span class="d">20問で、面談で聞かれそうな所と次にやることが分かります（無料・3分）</span></a>
+  <a class="it" href="../#service"><span class="en">Service &amp; Price</span><b>サービスと料金</b><span class="d">計画書の添削 5,000円、面談の想定問答 5,000円、資金繰り表 8,000円、開業1年目の伴走 月8,000円</span></a>
+  <a class="it" href="mailto:drca.business@gmail.com?subject=%E3%81%94%E7%9B%B8%E8%AB%87"><span class="en">Contact</span><b>メールで相談する</b><span class="d">平日21時まで・土日もお返事します</span></a>
+  <a class="it" href="../guide/kaigyo-shikin-keisan/"><span class="en">Free Simulator</span><b>開業資金かんたん試算</b><span class="d">毎月の返済額と、手元のお金が何か月もつかを計算します（無料）</span></a>
+  <a class="it" href="https://note.com/cc_fukugyo/n/naaa0123b3d19" target="_blank" rel="noopener"><span class="en">Practice Kit</span><b>創業融資の面談練習セット</b><span class="d">AIが面談官になって質問してくる説明文と、30問の解説（note・1,980円）</span></a>
+  <a class="it" href="../guide/"><span class="en">Column</span><b>開業のお金の記事</b><span class="d">面談で聞かれること、自己資金の目安、美容室・カフェなど業種別の準備</span></a>
+  <div class="sub"><a href="../homepage/">お店のホームページ制作</a><a href="../about/">プロフィール</a></div>
+</div>
+<div class="foot"><a href="https://note.com/cc_fukugyo" target="_blank" rel="noopener">note</a><a href="https://x.com/ramuram_web" target="_blank" rel="noopener">X</a><a href="../">トップ</a><br><br>© 2026 RAMURAM</div>
+<!-- Cloudflare Web Analytics（印のついた端末は数えない。印は /me/ か、ページ下の帯を3秒以内に5回たたくとつく） --><script>(function(){var K='ramuram_me';function me(){try{return localStorage.getItem(K)==='1'}catch(e){return false}}if(!me()){var s=document.createElement('script');s.defer=true;s.src='https://static.cloudflareinsights.com/beacon.min.js';s.setAttribute('data-cf-beacon','{"token": "467a3fa5c0e5444b9888d564e38f9669"}');document.body.appendChild(s)}var f=document.querySelector('.foot');if(f){var n=0,t=0;f.addEventListener('click',function(){var now=Date.now();if(now-t>3000)n=0;t=now;n++;if(n>=5){n=0;try{localStorage.setItem(K,'1');alert('この端末からの訪問は、これから数えません')}catch(e){}}})}})();</script>
 </body>
 </html>
