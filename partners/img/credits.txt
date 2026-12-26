@@ -1,0 +1,4 @@
+﻿写真はすべて Unsplash（無料で商用利用できるライセンス）。
+hero.jpg : https://images.unsplash.com/photo-1709880945165-d2208c6ad2ec
+profile.jpg : https://images.unsplash.com/photo-1563693998336-93c10e5d8f91
+contact.jpg : https://images.unsplash.com/photo-1694253988732-816ab6e60caa
