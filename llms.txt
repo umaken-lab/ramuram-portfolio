@@ -15,6 +15,7 @@
 - [開業資金かんたん試算](https://ramuram.drca-business.workers.dev/guide/kaigyo-shikin-keisan/): 返済額と、手元のお金が何か月もつか
 
 ## 記事（創業融資・開業資金）
+- [追加の融資・借り換えの前に、銀行は決算書のどこを見る？](kyoto-homepage-kojin-kaisha/guide/kessansho-yushi/): すでに営業している中小企業・個人事業主向け。
 - [創業融資・開業資金のよくある質問](https://ramuram.drca-business.workers.dev/guide/faq/): 記事の質問と答えのまとめ
 - [創業融資の面談で聞かれること｜元銀行員が確かめていたこと](https://ramuram.drca-business.workers.dev/guide/mendan/): 創業融資の面談では何を聞かれるのか。銀行で事業性融資を6年担当していた元銀行員が、面談で必ず聞いていたこと、話が進みやすかった人の共通点、考え直してもらうことが多かった理由をまとめました。
 - [創業融資の自己資金はいくら必要？元銀行員が見ていた2つの目安](https://ramuram.drca-business.workers.dev/guide/jikoshikin/): 創業融資で自己資金はいくらあればよいのか。銀行で事業性融資を6年担当していた元銀行員が、実際に見ていた2つの目安と、預金以外で自己資金に入るもの、通帳で確かめていたことをまとめました。
