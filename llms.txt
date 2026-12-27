@@ -1,0 +1,40 @@
+# ラムラム｜元融資担当の開業資金と融資の準備
+
+> 銀行に7年勤め、そのうち6年は法人と個人事業主の事業性融資を担当していた元銀行員（ラムラム）のサイトです。創業融資（日本政策金融公庫・銀行・信用金庫）の創業計画書の添削、融資の面談の準備、資金繰り表づくりを、オンラインで全国からお受けしています。会社員のまま開業準備をしている方にも、夜と土日に対応します。融資のあっせんや審査に通ることの約束、計画書の代筆、税務・記帳はしていません。
+
+記事の目安（自己資金は借りたい額の4分の1、運転資金は月の売上の2〜3か月分など）は、担当していたころの経験にもとづくもので、決まりではありません。融資するかどうかは金融機関が決めます。
+
+## サービスと連絡先
+- [トップ（サービスと料金）](https://ramuram.drca-business.workers.dev/): 創業計画書の添削 5,000円、面談の想定問答 5,000円、資金繰り表 8,000円、決算書の見立て 8,000円、一緒に作る伴走 15,000円〜、開業1年目の資金繰り伴走 月8,000円
+- [プロフィール](https://ramuram.drca-business.workers.dev/about/): 経歴と、お受けしないこと
+- 連絡先: drca.business@gmail.com（ココナラ「ラムラム 元融資担当」からも依頼できます）
+
+## 無料の道具
+- [創業計画書セルフチェック](https://ramuram.drca-business.workers.dev/guide/keikakusho-check/): 面談で聞かれる所を20問で確認
+- [創業融資の面談練習](https://ramuram.drca-business.workers.dev/guide/mendan-renshu/): よく聞かれる12問に60秒で答える
+- [開業資金かんたん試算](https://ramuram.drca-business.workers.dev/guide/kaigyo-shikin-keisan/): 返済額と、手元のお金が何か月もつか
+
+## 記事（創業融資・開業資金）
+- [創業融資・開業資金のよくある質問](https://ramuram.drca-business.workers.dev/guide/faq/): 記事の質問と答えのまとめ
+- [創業融資の面談で聞かれること｜元銀行員が確かめていたこと](https://ramuram.drca-business.workers.dev/guide/mendan/): 創業融資の面談では何を聞かれるのか。銀行で事業性融資を6年担当していた元銀行員が、面談で必ず聞いていたこと、話が進みやすかった人の共通点、考え直してもらうことが多かった理由をまとめました。
+- [創業融資の自己資金はいくら必要？元銀行員が見ていた2つの目安](https://ramuram.drca-business.workers.dev/guide/jikoshikin/): 創業融資で自己資金はいくらあればよいのか。銀行で事業性融資を6年担当していた元銀行員が、実際に見ていた2つの目安と、預金以外で自己資金に入るもの、通帳で確かめていたことをまとめました。
+- [開業資金はいくら借りる？設備資金と運転資金の分け方｜元融資担当](https://ramuram.drca-business.workers.dev/guide/kaigyo-shikin-uchiwake/): 開業資金の融資は、設備資金と運転資金に分けて考えます。銀行で事業性融資を6年担当していた元銀行員が、運転資金の目安（予定月商の2〜3か月分）、設備の費用対効果の考え方、業種による見られ方の違いをまとめました。
+- [開業後、融資の返済で苦しくなる人の共通点｜元融資担当が見てきたこと](https://ramuram.drca-business.workers.dev/guide/hensai-kurushii/): 開業してから融資の返済で苦しくなる人には、共通することがあります。銀行で事業性融資を6年担当していた元銀行員が、運転資金と生活費の混同、最初の月から始まる返済、足りなくなったときに借りにくい理由をまとめました。
+- [開業1年目、お金が足りなくなるのはいつ？元融資担当が見てきた2つの場面](https://ramuram.drca-business.workers.dev/guide/kaigyo-okane/): 開業したばかりのお店で、お金が足りなくなりやすいのはどんな時か。銀行で事業性融資を6年担当していた立場から、よくある2つの場面と、前もってできる準備をまとめました。
+- [美容室の開業、融資の面談で聞かれること｜元融資担当が見るポイント](https://ramuram.drca-business.workers.dev/guide/biyoshitsu-kaigyo-mendan/): 美容室を開業するときの創業融資の面談では、何を聞かれるのか。銀行で事業性融資を6年担当していた元銀行員が、美容室ならではの確認ポイント（前の店からのお客さん、席数とスタッフ、設備の見積もり、材料費）と、面談の前に準備しておくことをまとめました。
+- [カフェの開業、融資の面談で聞かれること｜元融資担当が見るポイント](https://ramuram.drca-business.workers.dev/guide/cafe-kaigyo-mendan/): カフェを開業するときの創業融資の面談では、何を聞かれるのか。銀行で事業性融資を6年担当していた元銀行員が、カフェならではの確認ポイント（飲食の経験、席数と回転、時間帯ごとの売上、原価、設備）と、面談の前に準備しておくことをまとめました。
+- [飲食店（居酒屋・小料理屋）の開業、融資の面談で聞かれること｜元融資担当が見るポイント](https://ramuram.drca-business.workers.dev/guide/inshoku-kaigyo-mendan/): 居酒屋・小料理屋などの飲食店を開業するときの創業融資の面談では、何を聞かれるのか。銀行で事業性融資を6年担当していた元銀行員が、飲食店ならではの確認ポイント（経験と任されていたこと、席数と回転から出す売上、原価とお酒の割合、居抜きか一から作るか、人件費）と、面談の前に準備しておくことをまとめました。
+- [ネイルサロンの開業、融資の面談で聞かれること｜元融資担当が見るポイント](https://ramuram.drca-business.workers.dev/guide/nail-kaigyo-mendan/): ネイルサロンを開業するときの創業融資の面談では、何を聞かれるのか。銀行で事業性融資を6年担当していた元銀行員が、ネイルサロンならではの確認ポイント（自宅かテナントか、指名のお客さん、施術時間から出す売上の上限、材料費）と、面談の前に準備しておくことをまとめました。
+- [整体院の開業、融資の面談で聞かれること｜元融資担当が見るポイント](https://ramuram.drca-business.workers.dev/guide/seitai-kaigyo-mendan/): 整体院を開業するときの創業融資の面談では、何を聞かれるのか。銀行で事業性融資を6年担当していた元銀行員が、整体院ならではの確認ポイント（施術の経験、1日の施術枠から出す売上の上限、回数券のお金、集客の費用）と、面談の前に準備しておくことをまとめました。
+- [学習塾の開業、融資の面談で聞かれること｜元融資担当が見るポイント](https://ramuram.drca-business.workers.dev/guide/juku-kaigyo-mendan/): 学習塾を開業するときの創業融資の面談では、何を聞かれるのか。銀行で事業性融資を6年担当していた元銀行員が、学習塾ならではの確認ポイント（教えてきた経験、生徒数と月謝から出す売上、生徒が集まるまでの時間と季節の波、講師の人件費、フランチャイズの加盟金とロイヤリティ）と、面談の前に準備しておくことをまとめました。
+
+## 記事（お店のホームページ）
+- [お店を開業したら、ホームページはいつ作る？開業前後にやっておくこと](https://ramuram.drca-business.workers.dev/guide/kaigyo-homepage/)
+- [京都の個人店のホームページ、いくらかかる？料金の内訳と安く始める方法](https://ramuram.drca-business.workers.dev/guide/kyoto-homepage-price/)
+- [美容室・ネイルサロンのホームページに載せること｜ホットペッパーとの使い分け](https://ramuram.drca-business.workers.dev/guide/salon-homepage/)
+- [カフェ・居酒屋のホームページ、グルメサイトだけで困ること｜京都の飲食店向け](https://ramuram.drca-business.workers.dev/guide/restaurant-homepage/)
+- [整体院・治療院のホームページに載せること｜はじめての方が予約しやすくなる書き方](https://ramuram.drca-business.workers.dev/guide/seitai-homepage/)
+- [料理教室・習い事・レンタルスペースのホームページ｜申し込みと予約を迷わせない作り方](https://ramuram.drca-business.workers.dev/guide/kyoshitsu-homepage/)
+- [お店のGoogleマップ（ビジネスプロフィール）の整え方と、紹介文の書き方](https://ramuram.drca-business.workers.dev/guide/google-map/)
+- [Instagramだけでお店をやっている人が、ホームページを持つ理由](https://ramuram.drca-business.workers.dev/guide/instagram-only/)
+- [お店のホームページ制作（無料で見本）](https://ramuram.drca-business.workers.dev/homepage/)
