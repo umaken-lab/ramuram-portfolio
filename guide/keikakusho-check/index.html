@@ -82,7 +82,7 @@ var sc=Math.round(sum/(total*2)*100),msg=sc>=85?'よく準備できています�
 weak.sort(function(a,b){return a.v-b.v});
 var wh=weak.length?weak.map(function(w){return '<div class="w"><b>'+(w.v===0?'【まだ】':'【少し不安】')+w.q[0]+'</b><div class="ask">面談で聞かれそうなこと：'+w.q[1]+'</div><div class="todo">次にやること：'+w.q[2]+(w.q[3]?'（<a href="'+w.q[3]+'">関連する記事</a>）':'')+'</div></div>'}).join(''):'<div class="ok">全部「できている」です。計画書の数字が全体として筋が通っているか、第三者の目で一度見てもらうと、さらに安心です。</div>';
 var r=document.getElementById('res');r.style.display='block';
-r.innerHTML='<div class="score"><p>準備の目安</p><b>'+sc+'</b><small> 点</small><p>'+msg+'</p></div><div class="cats">'+cat+'</div><div class="weak"><h3>面談で聞かれそうな所（'+weak.length+'か所）</h3>'+wh+'</div><div class="end"><h3>計画書を、融資する側の目線で見てほしいときは</h3><p>計画書の添削（面談で聞かれそうな所と直し方をお返しします）と、面談の想定問答をお受けしています。会社員のまま開業準備をしている方も、夜と土日にオンラインで対応します。</p><p>ココナラで「ラムラム　元融資担当」で探せます。</p></div><div class="share">このチェックを人に教える<button id="cp">リンクをコピー</button></div>';
+r.innerHTML='<div class="score"><p>準備の目安</p><b>'+sc+'</b><small> 点</small><p>'+msg+'</p></div><div class="cats">'+cat+'</div><div class="weak"><h3>面談で聞かれそうな所（'+weak.length+'か所）</h3>'+wh+'</div><div class="end"><h3>計画書を、融資する側の目線で見てほしいときは</h3><p>計画書の添削（面談で聞かれそうな所と直し方をお返しします）と、面談の想定問答をお受けしています。会社員のまま開業準備をしている方も、オンラインで対応します。</p><p>ココナラで「ラムラム　元融資担当」で探せます。</p></div><div class="share">このチェックを人に教える<button id="cp">リンクをコピー</button></div>';
 document.getElementById('cp').onclick=function(){var u=location.origin+location.pathname;if(navigator.clipboard){navigator.clipboard.writeText(u).then(function(){document.getElementById('cp').textContent='コピーしました'})}};
 r.scrollIntoView({behavior:'smooth'})};
 </script>
