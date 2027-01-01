@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /drafts/
+Disallow: /mihon/
 
 # AI検索・AIアシスタントの読み取りを許可
 User-agent: GPTBot
